@@ -1,7 +1,6 @@
 require("miku.remap")
 require("miku.lazy")
 require("miku.set")
-print("hello from miku")
 require'nvim-treesitter'.setup()
 
 

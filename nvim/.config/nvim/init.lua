@@ -1,3 +1,2 @@
 
 require("miku")
-print("hello")
