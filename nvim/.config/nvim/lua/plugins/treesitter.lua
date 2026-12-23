@@ -6,14 +6,30 @@ return {
 		init = function()
 			local parsers = {
 				"lua",
+                "vim",
+                "vimdoc",
+                "query",
+
                 "bash",
+                "fish",
+                "gitignore",
+
                 "c",
                 "cpp",
-				"vim",
-				"vimdoc",
-				"query",
+
+                "python",
+                "toml",
+
+                "javascript",
+                "typescript",
+                "tsx",
+                "html",
+                "css",
+
 				"json",
-				"gitignore",
+                "yaml",
+                "markdown",
+                "markdown_inline",
 			}
 
 			local group = vim.api.nvim_create_augroup("ThePrimeagenTreesitter", { clear = true })
