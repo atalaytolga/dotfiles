@@ -1,0 +1,27 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.git-credentials
+.ssh/
+
+.gitconfig.local
+.zshrc.local
+*.local.conf
+*.local.lua
+
+*.swp
+*.swo
+*~
+
+# Shell history
+.zsh_history
+.bash_history
+fish_history
+
+
+# Misc
+.DS_Store
+*.log
