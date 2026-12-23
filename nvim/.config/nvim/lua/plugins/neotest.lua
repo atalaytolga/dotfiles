@@ -5,13 +5,23 @@ return {
 		"nvim-lua/plenary.nvim",
 		"antoinemadec/FixCursorHold.nvim",
 		"nvim-treesitter/nvim-treesitter",
+
+		-- Go
 		"fredrikaverpil/neotest-golang",
 		"leoluz/nvim-dap-go",
+
+		-- Python
+		"nvim-neotest/neotest-python",
 	},
 	config = function()
 		require("neotest").setup({
 			adapters = {
 				require("neotest-golang")({
+					dap = { justMyCode = false },
+				}),
+
+				require("neotest-python")({
+					runner = "pytest",
 					dap = { justMyCode = false },
 				}),
 			},
