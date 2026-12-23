@@ -35,7 +35,8 @@ return {
                 "vtsls",
                 "tailwindcss",
                 "texlab",
-        		"pyright",
+                "pyright",
+                "ruff"
             },
             handlers = {
                 function(server_name) -- default handler (optional)
@@ -62,10 +63,21 @@ return {
                 end,
                 ["lua_ls"] = function()
                     local lspconfig = require("lspconfig")
+
                     lspconfig.lua_ls.setup {
                         capabilities = capabilities,
                         settings = {
                             Lua = {
+                                runtime = {
+                                    version = 'LuaJIT',
+                                },
+                                diagnostics = {
+                                    globals = { 'vim' },
+                                },
+                                workspace = {
+                                    library = vim.api.nvim_get_runtime_file("", true),
+                                    checkThirdParty = false,
+                                },
                                 format = {
                                     enable = true,
                                     -- Put format options here
