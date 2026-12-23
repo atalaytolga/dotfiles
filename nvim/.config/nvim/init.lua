@@ -1,0 +1,3 @@
+
+require("miku")
+print("hello")
