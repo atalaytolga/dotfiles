@@ -3,3 +3,8 @@ tree-sitter-cli
 base-devel
 npm
 python
+uv
+clang
+cmake
+ninja
+gdb
